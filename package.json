@@ -1,0 +1,13 @@
+{
+  "name": "dm-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instagram comment and message automations for one team's own accounts. Runs on one Mac, nothing public.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test --test-concurrency=8 \"test/*.test.ts\"",
+    "fake": "node test/fake-instagram.ts"
+  }
+}
